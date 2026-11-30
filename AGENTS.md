@@ -109,6 +109,11 @@ If the kit is missing on a machine, install it from this repository with
 - Before any non-trivial change: read handoff and git state, explore with a
   cheap read-only pass, then ask the owner concrete questions in one batch.
   Never fill a gap with a guess.
+- Deepen, don't enlarge: before scoping a task, ask what a top professional
+  would do that the owner is not asking for, what rawest material they would
+  start from instead of pre-digested material, which specific methods and tools
+  they would use, and what — other than the AI or the owner — would show the
+  result is right. Then frame the work to ask for exactly that.
 - Keep the agent set small and tune each agent or instruction file separately;
   resume a session for related work, start fresh for a new ticket. On a drifting
   or polluted thread, restart with a 3-5 line brief and exact file paths.
